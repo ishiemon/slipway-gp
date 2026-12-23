@@ -1,0 +1,6 @@
+[
+  { "name": "01-cover-grid-start.png", "query": "?shot=cover&seed=1" },
+  { "name": "02-drift-item-peak.png", "query": "?shot=drift&seed=1" },
+  { "name": "03-tether-shortcut-peak.png", "query": "?shot=tether&seed=1" },
+  { "name": "04-finish-victory-peak.png", "query": "?shot=finish&seed=1" }
+]
